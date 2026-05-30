@@ -22,4 +22,7 @@ public class DataTypeClass {
         System.out.println("bool : " + t);
     }
     static boolean t ;
+    /*
+    hello from day 2 branch note master branch does not know about me
+    */
 }
